@@ -28,4 +28,4 @@ graph TD
 ## Copyrights ©
 
 Maxence BREUILLES ([@MisterAzix](https://github.com/MisterAzix))<br />
-Clément RENOU ([@FlanB](https://github.com/FlanB))
+Clément RENOU ([@flement](https://github.com/flement))
